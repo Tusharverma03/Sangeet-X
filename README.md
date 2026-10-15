@@ -1,5 +1,7 @@
 # 🎵 Sangeet
 
+**🎧 [Live Demo](https://sangeet-frontend-cyan.vercel.app/)** ·
+
 **A modern,  web music player** with a built-in library, an iTunes-powered discovery feed, synced lyrics lookup, personalised recommendations, favorites, listening analytics, and the ability to upload your own tracks that persist across sessions.
 
 Built with vanilla HTML/CSS/JavaScript on the frontend and a small Node.js + Express backend that proxies music search and lyrics.
